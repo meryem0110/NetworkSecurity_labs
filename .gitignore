@@ -3,6 +3,9 @@
 __pycache__/
 *.pyc
 *.conf
+
 certs/*.key
 cookies.txt
 login.json
+
+tor_service/
