@@ -31,6 +31,9 @@ The implementation was tested using dedicated Python scripts for frame generatio
 
 The official checker confirmed two successful unlock operations, including a second attempt with a new challenge.
 
+**Task 1 — BLE GATT Log:** netsec{d08b7ba2aef747f76d841279100d49b1}
+**Task 2 — BLE Smart Lock:** netsec{cr32_1s_n0t_4_m4c_374d7f2c}
+
 ## Files
 
 - `task2.py` — Smart lock communication and command implementation.
