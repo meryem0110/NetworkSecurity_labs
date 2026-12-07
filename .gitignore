@@ -9,3 +9,4 @@ cookies.txt
 login.json
 
 tor_service/
+Lab1/certs/*.key
