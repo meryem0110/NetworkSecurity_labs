@@ -45,6 +45,14 @@ git status --shortgit status --shortv
 
 The exercises involved WPA2-PSK password analysis and the recovery of plaintext from captured encrypted traffic.
 
+### Flags Obtained
+
+Task 1 — WPA2-PSK:
+netsec{81f2e8756d64f07c48b1eb6fb4716190}
+
+Task 2 — KRACK:
+netsec{c404583e6823216e80adc3885aa0c35c}
+
 ## Security Notes
 
 The repository contains only the analysis script. Captured traffic and potentially sensitive authentication material are not included.
