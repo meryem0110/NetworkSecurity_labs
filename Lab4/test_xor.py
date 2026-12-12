@@ -1,12 +1,19 @@
 
-originale = 12
-chiave = 5
+# Define the original value and the XOR key
+original = 12
+key = 5
 
-protetto = originale ^ chiave
-recuperato = protetto ^ chiave
+# Apply XOR to obtain the protected value
+encrypted = original ^ key
 
-print("Originale:", originale)
-print("Chiave:", chiave)
-print("Protetto:", protetto)
-print("Recuperato:", recuperato)
-print("Verifica:", originale == recuperato)
+# Apply XOR again with the same key to recover the original value
+decrypted = encrypted ^ key
+
+# Display the original value, key and results
+print("Original:", original)
+print("Key:", key)
+print("Encrypted:", encrypted)
+print("Decrypted:", decrypted)
+
+# Verify that the recovered value matches the original value
+print("Verification:", original == decrypted)
