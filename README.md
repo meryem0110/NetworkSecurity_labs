@@ -30,12 +30,14 @@ Analysis of TCP/NAT and TLS traffic using Wireshark and TShark, including HTTP h
 
 Analysis of WPA2-PSK authentication and KRACK using Aircrack-ng, Wireshark, and Python.
 
+**Result:** all tasks passed.
 [Lab 3 Documentation](Lab3/README.md)
 
 ### Lab 4 — Bluetooth Low Energy Security
 
 Analysis of BLE communication and smart lock security, including challenge-response processing, CRC-32 verification, and command construction.
 
+**Result:** all tasks passed.
 [Lab 4 Documentation](Lab4/README.md)
 
 ## Tools and Technologies
