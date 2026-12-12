@@ -9,6 +9,7 @@ Both tasks were completed successfully.
 ## Task 1 — TCP/NAT Analysis
 
 **Tools:** Wireshark, TShark
+
 **Capture:** TCP/HTTP packet capture
 
 The first task involved identifying a TCP connection associated with an HTTP administrative login request.
@@ -36,6 +37,7 @@ Useful Wireshark display filters:
 ## Task 2 — TLS/JA4 Analysis
 
 **Tools:** Wireshark, TShark
+
 **Capture:** TLS packet capture
 
 The second task focused on analyzing TLS metadata to identify and correlate suspicious encrypted connections.
@@ -65,5 +67,3 @@ Both tasks passed the official Network Security laboratory tests.
 **Task 1 flag:** `netsec{c9c6deaf53b3c18bd02028fcb19d1198d99c654edc253160}`
 
 **Task 2 flag:** `netsec{3a21522a5daf1c627ddfe655857cfea69bbfdedcc7231018}`
-
-##
