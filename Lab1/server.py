@@ -2,13 +2,16 @@
 import socket
 import threading
 
+# TCP server configuration
 HOST = "0.0.0.0"
 PORT = 9001
+
+# Shared dictionary used to store key-value pairs
 
 memoria = {}
 memoria_lock = threading.Lock()
 
-
+# Handle requests from each connected client
 def gestisci_client(conn):
     with conn:
         buffer = ""
@@ -21,6 +24,8 @@ def gestisci_client(conn):
 
             buffer += data.decode("ascii")
 
+            # TCP data may arrive in multiple segments
+            # Process only complete commands ending with a newline
             while "\n" in buffer:
                 comando, buffer = buffer.split("\n", 1)
                 comando = comando.rstrip("\r")
@@ -43,7 +48,7 @@ def gestisci_client(conn):
                     parti = comando.split(" ", 2)
 
                     if len(parti) == 3 and parti[1] and parti[2]:
-                        with memoria_lock:
+                        with memoria_lock: # store the value while protecting shared data
                             memoria[parti[1]] = parti[2]
                         risposta = "OK"
                     else:
@@ -53,7 +58,7 @@ def gestisci_client(conn):
                     parti = comando.split(" ")
 
                     if len(parti) == 2 and parti[1]:
-                        with memoria_lock:
+                        with memoria_lock: # read the stored value safely across multiple threads
                             risposta = memoria.get(
                                 parti[1], "NOT_FOUND"
                             )
@@ -85,7 +90,7 @@ try:
 
         print("Client collegato:", addr)
 
-        thread = threading.Thread(
+        thread = threading.Thread( # Create a separate thread for each client connection
             target=gestisci_client,
             args=(conn,),
             daemon=True

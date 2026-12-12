@@ -4,6 +4,7 @@ import json
 from urllib.parse import urlparse, parse_qs
 import threading
 
+# Network configuration
 HOST = "0.0.0.0"
 PORT = 8080
 
